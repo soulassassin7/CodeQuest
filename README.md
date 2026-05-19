@@ -19,7 +19,7 @@ An NLP based DSA problems search platform.
    npm install
    ```
 
-3. Create a `.env.local` file in the project root and add your Groq API key:
+3. Create a `.env` file in the project root and add your Groq API key:
    ```
    GROQ_API_KEY=your_groq_api_key_here
    ```
